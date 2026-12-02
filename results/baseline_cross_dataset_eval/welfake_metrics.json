@@ -1,0 +1,48 @@
+{
+  "dataset": "welfake",
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\text_only_baseline_best.pt",
+  "original_records": 72134,
+  "evaluated_records": 71351,
+  "blank_text_excluded": 783,
+  "accuracy": 0.5231321214839315,
+  "macro_precision": 0.5290047060626332,
+  "macro_recall": 0.5260472153363013,
+  "macro_f1": 0.5120349281880275,
+  "confusion_matrix_true_rows_predicted_cols": [
+    [
+      13283,
+      23041
+    ],
+    [
+      10984,
+      24043
+    ]
+  ],
+  "class_report": {
+    "FAKE": {
+      "precision": 0.5473688548234228,
+      "recall": 0.36568109239070584,
+      "f1-score": 0.4384479543166477,
+      "support": 36324.0
+    },
+    "REAL": {
+      "precision": 0.5106405573018435,
+      "recall": 0.6864133382818968,
+      "f1-score": 0.5856219020594073,
+      "support": 35027.0
+    },
+    "accuracy": 0.5231321214839315,
+    "macro avg": {
+      "precision": 0.5290047060626332,
+      "recall": 0.5260472153363013,
+      "f1-score": 0.5120349281880275,
+      "support": 71351.0
+    },
+    "weighted avg": {
+      "precision": 0.5293385248029837,
+      "recall": 0.5231321214839314,
+      "f1-score": 0.5106972832340511,
+      "support": 71351.0
+    }
+  }
+}

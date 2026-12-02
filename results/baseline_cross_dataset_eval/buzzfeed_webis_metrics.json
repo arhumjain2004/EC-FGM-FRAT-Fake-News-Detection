@@ -1,0 +1,48 @@
+{
+  "dataset": "buzzfeed_webis",
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\text_only_baseline_best.pt",
+  "original_records": 1556,
+  "evaluated_records": 1556,
+  "blank_text_excluded": 0,
+  "accuracy": 0.5218508997429306,
+  "macro_precision": 0.49798184072770246,
+  "macro_recall": 0.4971098128112166,
+  "macro_f1": 0.46728316549569926,
+  "confusion_matrix_true_rows_predicted_cols": [
+    [
+      157,
+      190
+    ],
+    [
+      554,
+      655
+    ]
+  ],
+  "class_report": {
+    "FAKE": {
+      "precision": 0.22081575246132207,
+      "recall": 0.45244956772334294,
+      "f1-score": 0.29678638941398866,
+      "support": 347.0
+    },
+    "REAL": {
+      "precision": 0.7751479289940828,
+      "recall": 0.5417700578990902,
+      "f1-score": 0.6377799415774099,
+      "support": 1209.0
+    },
+    "accuracy": 0.5218508997429306,
+    "macro avg": {
+      "precision": 0.49798184072770246,
+      "recall": 0.4971098128112166,
+      "f1-score": 0.46728316549569926,
+      "support": 1556.0
+    },
+    "weighted avg": {
+      "precision": 0.6515275785719311,
+      "recall": 0.5218508997429306,
+      "f1-score": 0.5617357496746418,
+      "support": 1556.0
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "model": "text_only_bert",
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\text_only_baseline_best.pt",
+  "test_csv": "D:\\EC-FGM-FRAT\\data\\processed\\splits\\test.csv",
+  "test_records": 1554,
+  "accuracy": 0.8423423423423423,
+  "macro_precision": 0.8179006785564162,
+  "macro_recall": 0.7416363826050669,
+  "macro_f1": 0.7671699403202124,
+  "confusion_matrix_true_rows_predicted_cols": [
+    [
+      213,
+      185
+    ],
+    [
+      60,
+      1096
+    ]
+  ],
+  "class_report": {
+    "FAKE": {
+      "precision": 0.7802197802197802,
+      "recall": 0.535175879396985,
+      "f1-score": 0.6348733233979136,
+      "support": 398.0
+    },
+    "REAL": {
+      "precision": 0.8555815768930523,
+      "recall": 0.9480968858131488,
+      "f1-score": 0.8994665572425112,
+      "support": 1156.0
+    },
+    "accuracy": 0.8423423423423423,
+    "macro avg": {
+      "precision": 0.8179006785564162,
+      "recall": 0.7416363826050669,
+      "f1-score": 0.7671699403202124,
+      "support": 1554.0
+    },
+    "weighted avg": {
+      "precision": 0.8362804217605154,
+      "recall": 0.8423423423423423,
+      "f1-score": 0.8317007225770352,
+      "support": 1554.0
+    }
+  }
+}

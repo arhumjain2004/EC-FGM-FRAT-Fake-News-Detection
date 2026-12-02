@@ -1,0 +1,58 @@
+{
+  "dataset": "welfake",
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\frat_text_only_v5_best.pt",
+  "model_name": "bert-base-uncased",
+  "max_length": 256,
+  "original_records": 72134,
+  "evaluated_records": 71351,
+  "blank_text_excluded": 783,
+  "label_mapping_applied_to_metrics": {
+    "0": 1,
+    "1": 0
+  },
+  "label_convention_for_metrics": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "accuracy": 0.4903645358859722,
+  "macro_precision": 0.4867858284732317,
+  "macro_recall": 0.49915938453280645,
+  "macro_f1": 0.3420755637227992,
+  "confusion_matrix_true_rows_predicted_cols": [
+    [
+      557,
+      35767
+    ],
+    [
+      596,
+      34431
+    ]
+  ],
+  "class_report": {
+    "FAKE": {
+      "precision": 0.48308759757155245,
+      "recall": 0.015334214293580003,
+      "f1-score": 0.029724897937401608,
+      "support": 36324.0
+    },
+    "REAL": {
+      "precision": 0.49048405937491096,
+      "recall": 0.982984554772033,
+      "f1-score": 0.6544262295081967,
+      "support": 35027.0
+    },
+    "accuracy": 0.4903645358859722,
+    "macro avg": {
+      "precision": 0.4867858284732317,
+      "recall": 0.49915938453280645,
+      "f1-score": 0.3420755637227992,
+      "support": 71351.0
+    },
+    "weighted avg": {
+      "precision": 0.4867186029896439,
+      "recall": 0.4903645358859722,
+      "f1-score": 0.3363977342106177,
+      "support": 71351.0
+    }
+  }
+}

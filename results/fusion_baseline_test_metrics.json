@@ -1,0 +1,51 @@
+{
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\fusion_baseline_best.pt",
+  "checkpoint_epoch": 3,
+  "test_records": 1554,
+  "label_mapping": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "accuracy": 0.8416988416988417,
+  "macro_precision": 0.8122835366526218,
+  "macro_recall": 0.7461463893863782,
+  "macro_f1": 0.7694328643390655,
+  "confusion_matrix_labels_fake_real": [
+    [
+      219,
+      179
+    ],
+    [
+      67,
+      1089
+    ]
+  ],
+  "classification_report": {
+    "FAKE": {
+      "precision": 0.7657342657342657,
+      "recall": 0.550251256281407,
+      "f1-score": 0.6403508771929824,
+      "support": 398.0
+    },
+    "REAL": {
+      "precision": 0.8588328075709779,
+      "recall": 0.9420415224913494,
+      "f1-score": 0.8985148514851485,
+      "support": 1156.0
+    },
+    "accuracy": 0.8416988416988417,
+    "macro avg": {
+      "precision": 0.8122835366526218,
+      "recall": 0.7461463893863782,
+      "f1-score": 0.7694328643390655,
+      "support": 1554.0
+    },
+    "weighted avg": {
+      "precision": 0.8349890368817814,
+      "recall": 0.8416988416988417,
+      "f1-score": 0.8323956354180428,
+      "support": 1554.0
+    }
+  },
+  "note": "Held-out test set evaluated after checkpoint selection; not used for training or tuning."
+}

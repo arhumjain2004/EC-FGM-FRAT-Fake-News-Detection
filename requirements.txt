@@ -1,0 +1,14 @@
+torch
+transformers
+pandas
+numpy
+scikit-learn
+tqdm
+requests
+beautifulsoup4
+lxml
+sentence-transformers
+faiss-cpu
+tldextract
+trafilatura
+newspaper3k

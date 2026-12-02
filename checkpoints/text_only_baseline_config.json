@@ -1,0 +1,17 @@
+{
+  "model_name": "bert-base-uncased",
+  "max_length": 256,
+  "batch_size": 2,
+  "gradient_accumulation_steps": 4,
+  "effective_batch_size": 8,
+  "epochs": 3,
+  "learning_rate": 3e-06,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "seed": 42,
+  "selection_metric": "validation_macro_f1",
+  "input_features": [
+    "article_text"
+  ],
+  "test_split_used_during_training": false
+}

@@ -1,0 +1,20 @@
+{
+  "model_name": "bert-base-uncased",
+  "max_length": 256,
+  "batch_size": 2,
+  "grad_accum": 4,
+  "epochs": 3,
+  "lr": 3e-06,
+  "weight_decay": 0.01,
+  "epsilon": 0.8,
+  "seed": 42,
+  "log_every": 500,
+  "no_amp": false,
+  "method": "text-only BERT + FGM; FRAT excluded",
+  "attack_gradient": "current microbatch clean-loss embedding gradient",
+  "label_mapping": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "effective_batch_size": 8
+}

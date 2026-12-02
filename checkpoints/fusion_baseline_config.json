@@ -1,0 +1,27 @@
+{
+  "model_name": "bert-base-uncased",
+  "max_length": 256,
+  "batch_size": 2,
+  "gradient_accumulation_steps": 4,
+  "epochs": 3,
+  "learning_rate": 3e-06,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "seed": 42,
+  "source_feature_columns": [
+    "https",
+    "publication_date_present",
+    "references_present",
+    "author_present_found",
+    "author_present_not_found",
+    "author_present_unknown",
+    "source_type_fact_check",
+    "source_type_forum",
+    "source_type_news",
+    "source_type_other",
+    "source_type_social",
+    "source_type_unknown"
+  ],
+  "fusion_dim": 800,
+  "selection_metric": "validation_macro_f1"
+}

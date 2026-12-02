@@ -1,0 +1,48 @@
+{
+  "dataset": "FakeNewsNet original test split",
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\frat_text_only_v5_best.pt",
+  "records_in_test_csv": 1554,
+  "evaluated_records": 1554,
+  "blank_text_excluded": 0,
+  "accuracy": 0.7921492921492922,
+  "macro_precision": 0.7624196452085015,
+  "macro_recall": 0.6321138564796299,
+  "macro_f1": 0.6506516239268649,
+  "confusion_matrix_true_rows_predicted_cols": [
+    [
+      121,
+      277
+    ],
+    [
+      46,
+      1110
+    ]
+  ],
+  "class_report": {
+    "FAKE": {
+      "precision": 0.7245508982035929,
+      "recall": 0.30402010050251255,
+      "f1-score": 0.4283185840707965,
+      "support": 398.0
+    },
+    "REAL": {
+      "precision": 0.8002883922134102,
+      "recall": 0.9602076124567474,
+      "f1-score": 0.8729846637829335,
+      "support": 1156.0
+    },
+    "accuracy": 0.7921492921492922,
+    "macro avg": {
+      "precision": 0.7624196452085015,
+      "recall": 0.6321138564796299,
+      "f1-score": 0.6506516239268649,
+      "support": 1554.0
+    },
+    "weighted avg": {
+      "precision": 0.7808910160126977,
+      "recall": 0.7921492921492922,
+      "f1-score": 0.7590997862247414,
+      "support": 1554.0
+    }
+  }
+}

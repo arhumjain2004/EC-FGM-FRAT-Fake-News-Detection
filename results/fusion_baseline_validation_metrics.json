@@ -1,0 +1,51 @@
+{
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\fusion_baseline_best.pt",
+  "checkpoint_epoch": 3,
+  "validation_records": 1553,
+  "label_mapping": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "accuracy": 0.8422408242112042,
+  "macro_precision": 0.8153180984624065,
+  "macro_recall": 0.743531721475077,
+  "macro_f1": 0.7681277328336151,
+  "confusion_matrix_labels_fake_real": [
+    [
+      215,
+      182
+    ],
+    [
+      63,
+      1093
+    ]
+  ],
+  "classification_report": {
+    "FAKE": {
+      "precision": 0.7733812949640287,
+      "recall": 0.5415617128463476,
+      "f1-score": 0.6370370370370371,
+      "support": 397.0
+    },
+    "REAL": {
+      "precision": 0.8572549019607844,
+      "recall": 0.9455017301038062,
+      "f1-score": 0.8992184286301933,
+      "support": 1156.0
+    },
+    "accuracy": 0.8422408242112042,
+    "macro avg": {
+      "precision": 0.8153180984624065,
+      "recall": 0.743531721475077,
+      "f1-score": 0.7681277328336151,
+      "support": 1553.0
+    },
+    "weighted avg": {
+      "precision": 0.835813934814801,
+      "recall": 0.8422408242112042,
+      "f1-score": 0.8321958835803008,
+      "support": 1553.0
+    }
+  },
+  "note": "Validation set evaluated for model assessment; not used for training."
+}

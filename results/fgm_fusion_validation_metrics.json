@@ -1,0 +1,52 @@
+{
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\evidence_fgm\\best_model.pt",
+  "checkpoint_epoch": 3,
+  "checkpoint_recorded_val_macro_f1": 0.781132607290558,
+  "validation_records": 1553,
+  "label_mapping": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "accuracy": 0.8506117192530586,
+  "macro_precision": 0.8284009266098167,
+  "macro_recall": 0.7557699179834921,
+  "macro_f1": 0.781132607290558,
+  "confusion_matrix_labels_fake_real": [
+    [
+      223,
+      174
+    ],
+    [
+      58,
+      1098
+    ]
+  ],
+  "classification_report": {
+    "FAKE": {
+      "precision": 0.7935943060498221,
+      "recall": 0.5617128463476071,
+      "f1-score": 0.6578171091445427,
+      "support": 397.0
+    },
+    "REAL": {
+      "precision": 0.8632075471698113,
+      "recall": 0.9498269896193772,
+      "f1-score": 0.9044481054365733,
+      "support": 1156.0
+    },
+    "accuracy": 0.8506117192530586,
+    "macro avg": {
+      "precision": 0.8284009266098167,
+      "recall": 0.7557699179834921,
+      "f1-score": 0.781132607290558,
+      "support": 1553.0
+    },
+    "weighted avg": {
+      "precision": 0.8454120180489898,
+      "recall": 0.8506117192530586,
+      "f1-score": 0.8414007741243156,
+      "support": 1553.0
+    }
+  },
+  "note": "Evaluation only; no training or checkpoint selection performed."
+}

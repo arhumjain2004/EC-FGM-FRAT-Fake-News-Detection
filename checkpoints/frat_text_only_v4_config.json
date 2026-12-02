@@ -1,0 +1,23 @@
+{
+  "model_name": "bert-base-uncased",
+  "max_length": 256,
+  "batch_size": 2,
+  "grad_accum": 4,
+  "epochs": 3,
+  "lr": 3e-06,
+  "weight_decay": 0.01,
+  "epsilon": 0.8,
+  "lambda_fr": 0.1,
+  "seed": 42,
+  "log_every": 500,
+  "no_amp": false,
+  "method": "text-only BERT + Eq. (2) FGM-FRAT; squared L2 feature penalty",
+  "feature_layer": "final encoder layer [CLS] hidden state",
+  "attack_direction": "current microbatch clean classification-loss embedding gradient (one-step FGM)",
+  "outer_objective": "adversarial CE + lambda_fr * mean per-example squared L2 feature difference",
+  "label_mapping": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "effective_batch_size": 8
+}

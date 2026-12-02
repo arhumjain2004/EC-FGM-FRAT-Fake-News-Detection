@@ -1,0 +1,66 @@
+# Python environments and caches
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model weights and serialized checkpoints; small JSON configs/scalers remain trackable
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.pickle
+
+# Local datasets, archives, generated features, and indexes
+/data/**
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.npy
+*.npz
+*.faiss
+
+# Keep compact metrics and histories; omit predictions and intermediate outputs
+/results/**
+!/results/
+!/results/*_metrics.json
+!/results/*_history.csv
+!/results/baseline_cross_dataset_eval/
+!/results/baseline_cross_dataset_eval/*_metrics.json
+!/results/baseline_cross_dataset_eval/cross_dataset_eval/
+!/results/baseline_cross_dataset_eval/cross_dataset_eval/*_metrics.json
+
+# Credentials and local environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# Generated and temporary files
+*.log
+*.tmp
+*.bak
+temporary.py
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Frontend dependencies/build output, if added later
+node_modules/
+dist/
+build/
+*.bin

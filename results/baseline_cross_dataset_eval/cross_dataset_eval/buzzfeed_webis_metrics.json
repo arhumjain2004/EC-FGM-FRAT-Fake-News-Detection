@@ -1,0 +1,58 @@
+{
+  "dataset": "buzzfeed_webis",
+  "checkpoint": "D:\\EC-FGM-FRAT\\checkpoints\\frat_text_only_v5_best.pt",
+  "model_name": "bert-base-uncased",
+  "max_length": 256,
+  "original_records": 1556,
+  "evaluated_records": 1556,
+  "blank_text_excluded": 0,
+  "label_mapping_applied_to_metrics": {
+    "0": 0,
+    "1": 1
+  },
+  "label_convention_for_metrics": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "accuracy": 0.7667095115681234,
+  "macro_precision": 0.5340649053463699,
+  "macro_recall": 0.504683890990482,
+  "macro_f1": 0.462014772905862,
+  "confusion_matrix_true_rows_predicted_cols": [
+    [
+      11,
+      336
+    ],
+    [
+      27,
+      1182
+    ]
+  ],
+  "class_report": {
+    "FAKE": {
+      "precision": 0.2894736842105263,
+      "recall": 0.03170028818443804,
+      "f1-score": 0.05714285714285714,
+      "support": 347.0
+    },
+    "REAL": {
+      "precision": 0.7786561264822134,
+      "recall": 0.9776674937965261,
+      "f1-score": 0.8668866886688669,
+      "support": 1209.0
+    },
+    "accuracy": 0.7667095115681234,
+    "macro avg": {
+      "precision": 0.5340649053463699,
+      "recall": 0.504683890990482,
+      "f1-score": 0.462014772905862,
+      "support": 1556.0
+    },
+    "weighted avg": {
+      "precision": 0.6695646692403912,
+      "recall": 0.7667095115681234,
+      "f1-score": 0.6863075694275267,
+      "support": 1556.0
+    }
+  }
+}
